@@ -1,15 +1,32 @@
-# Personal Website
+# Personal Portfolio
 
-Welcome to my personal portfolio website! Here, you’ll find a showcase of my work, skills, and creativity.
+My personal portfolio website showcasing my work, skills, and projects.
 
-I’ve built this website to:
+**Live:** [huberthuang.vercel.app](https://huberthuang.vercel.app/)
 
-1. Share my work with the world.
-2. Document my growth and learning experiences.
-3. Create a space for collaboration and connection.
+## Tech Stack
 
-Feel free to explore, draw inspiration, or even use this as a reference for building your own portfolio. I hope you find it insightful and engaging!
+- **Framework:** Next.js (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
+- **Deployment:** Vercel
 
-## Contributions
+## Getting Started
 
-Contributions make the open-source community an amazing place to learn, inspire, and create. Any contributions you make are greatly appreciated. Please read the [contribution guidelines](/CONTRIBUTING.md) for further guidance.
+```bash
+# Clone the repo
+git clone https://github.com/hhubert14/personal-portfolio.git
+cd personal-portfolio
+
+# Install dependencies
+npm install
+
+# Run locally
+npm run dev
+```
+
+Open [http://localhost:3000](http://localhost:3000) to view it.
+
+## License
+
+MIT
