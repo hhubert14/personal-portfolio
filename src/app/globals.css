@@ -59,7 +59,7 @@
     @apply bg-neutral-900 text-neutral-50 p-5 overflow-y-auto;
 }
 
-.article > p > code {
+.article code:not(pre code) {
     @apply bg-neutral-900 text-neutral-50 px-1 py-0.5 rounded;
 }
 
